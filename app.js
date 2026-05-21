@@ -15,7 +15,7 @@ app.use("/basket", basketApi);
 app.use("/purchases", purchaseApi);
 
 app.get("/", (req, res) => {
-  res.send("Online Store API Active");
+  res.send("Online Store API Active Basuage");
 });
 
 const PORT = 4000;

@@ -29,7 +29,7 @@ const items = [
     title: "Laptop",
     cost: "$999.00"
   }
-  
+
 ];
 
 const customers = [
@@ -43,9 +43,31 @@ const customers = [
   }
 ];
 
-const basket = [];
+const basket = [
+  {
+    itemId: 102,
+    title: "Basuage T-Shirt",
+    cost: "$80.00"
+  },
+  {
+    itemId: 103,
+    title: "School Bag",
+    cost: "$9.00"
+  },
+  {
+    itemId: 104,
+    title: "Iphone Case",
+    cost: "$9.80"
+  },
+];
 
-const purchases = [];
+const purchases = [
+  {
+    itemId: 102,
+    title: "Basuage T-Shirt",
+    cost: "$80.00"
+  },
+];
 
 module.exports = {
   items,
